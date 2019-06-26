@@ -1,1 +1,1 @@
-For more information please contact me by mail.
+For more information please contact me by mail (see CV).
